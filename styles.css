@@ -133,7 +133,6 @@ img.fish-photo {
 
 /* GALLERY */
 .blk-gallery {
-   border: 3px solid red;
     display: grid;
     grid-template-columns: 1fr; 
     gap: 16px;
