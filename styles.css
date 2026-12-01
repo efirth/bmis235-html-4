@@ -86,7 +86,11 @@ p {
     font-size: 18px;
     line-height: 1.5;
 }
-
+img.fish-photo {
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+}
 footer {
     text-align: center;
     font-size: 14px;
