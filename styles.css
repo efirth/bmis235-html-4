@@ -146,6 +146,8 @@ img.fish-photo {
     height: 180px;
     object-fit: cover;           /* crops photos to the same shape */
     border-radius: 10px;
+
+   
 }
 .blk-gallery figcaption { text-align: center; font-size: 15px; margin-top: 6px; }
 
