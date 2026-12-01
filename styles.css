@@ -25,22 +25,22 @@ body {
 
 /* Homepage background */
 #home {
-    background-image: url("img/home.jpg");
+    background-image: url("img/homeback.png");
 }
 
 /* Laws and regulations background */
 #lawsandregulations {
-    background-image: url("img/lawsandregulations.jpg");
+    background-image: url("img/lawsandregulationsback.png");
 }
 
 /* Fish species background */
 #species {
-    background-image: url("img/species.jpg");
+    background-image: url("img/speciesback.png");
 }
 
 /* Fishing techniques background */
 #howtofish {
-    background-image: url("img/howtofish.jpg");
+    background-image: url("img/howtofishback.png");
 }
 
 /* Apply these settings to all page backgrounds */
