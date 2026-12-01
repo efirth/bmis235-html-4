@@ -23,6 +23,34 @@ body {
     padding: 0 20px 40px 20px;
 }
 
+/* Homepage background */
+#home {
+    background-image: url("img/home.jpg");
+}
+
+/* Laws and regulations background */
+#lawsandregulations {
+    background-image: url("img/lawsandregulations.jpg");
+}
+
+/* Fish species background */
+#species {
+    background-image: url("img/species.jpg");
+}
+
+/* Fishing techniques background */
+#howtofish {
+    background-image: url("img/howtofish.jpg");
+}
+
+/* Apply these settings to all page backgrounds */
+body {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
 /* the menu at the top of every page */
 nav {
     background-color: #4B574F !important;
