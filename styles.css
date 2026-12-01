@@ -119,9 +119,21 @@ img.fish-photo {
     text-decoration: none;
 }
 
+/* FAQ */
+.blk-faq { max-width: 600px; margin: 30px auto; }
+.blk-faq details {
+    border: 2px solid #BCD5D6;
+    border-radius: 10px;
+    padding: 12px 16px;
+    margin-bottom: 10px;
+    background-color: white;
+}
+.blk-faq summary { font-weight: bold; cursor: pointer; }
+.blk-faq p { margin: 10px 0 0 0; }
+
 footer {
     text-align: center;
     font-size: 14px;
-    color: #777777;
+    color: #4B6566;
     margin-top: 40px;
 }
